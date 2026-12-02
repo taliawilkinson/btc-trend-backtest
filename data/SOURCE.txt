@@ -1,5 +1,0 @@
-source: Yahoo Finance BTC-USD (yfinance)
-downloaded: 2026-12-02 15:04 UTC
-rows: 4459
-first: 2014-09-17
-last: 2026-12-01
